@@ -1,6 +1,6 @@
-***
-#project description
+#[deformation]
 
+### project description:
 _[deformation]_ is a DirectX-based application demoing real-time soft-body physics.
 
 ### features:
