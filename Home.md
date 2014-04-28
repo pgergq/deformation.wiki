@@ -1,6 +1,6 @@
 ##`[deformation]`
 
-> _[deformation]_ is a `DirectX`-based application demoing real-time soft-body physics.
+> **`[deformation]`** is a `DirectX`-based application demoing real-time soft-body physics.
 
 ### features:
 * `C++`, `Direct3D 11` application with `HLSL v5.0` shaders
