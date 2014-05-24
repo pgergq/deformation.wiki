@@ -10,5 +10,7 @@
 
 
 ### `demo video`
-* [initial release without new features] (http://www.youtube.com/watch?v=VMqnM_6nF7M)
+* [`The Draggable Bunny` (dragging demo)](http://www.youtube.com/watch?v=VMqnM_6nF7M "The Draggable Bunny")
+* [`The Shining Bunny` (shading demo)](http://www.youtube.com/watch?v=s24XAhWnHpA "The Shining Bunny")
+* [`The Three Bunnies` (n-body demo)](http://www.youtube.com/watch?v=l3khb3_xvGc "The Three Bunnies")
 * more demo coming soon...
